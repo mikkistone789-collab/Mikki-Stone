@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mikki-Stone Guestbook</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <h1>Mikki-Stone</h1>
+        <p class="subtitle">Sign the guestbook and leave a message.</p>
+      </header>
+
+      <section class="card">
+        <form id="entry-form" class="entry-form" autocomplete="off">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" maxlength="80" placeholder="Your name" required />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" maxlength="500" rows="3" placeholder="Say something nice…" required></textarea>
+          </div>
+          <button type="submit" id="submit-btn">Sign guestbook</button>
+          <p id="form-error" class="form-error" role="alert" hidden></p>
+        </form>
+      </section>
+
+      <section class="entries">
+        <h2>Recent entries <span id="entry-count" class="badge">0</span></h2>
+        <ul id="entry-list" class="entry-list"></ul>
+        <p id="empty-state" class="empty-state">No entries yet — be the first to sign!</p>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
